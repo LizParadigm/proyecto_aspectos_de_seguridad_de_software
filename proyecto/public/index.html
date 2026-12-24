@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Acceso VVBA México</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- ================================================================
+       LABORATORIO ACADÉMICO - SIMULACIÓN DE PHISHING (banco ficticio VVBA)
+       Uso exclusivamente educativo, en entorno aislado. Solo datos de prueba.
+       ================================================================ -->
+  <div class="lab-banner">⚠️ ENTORNO DE PRUEBA · PROYECTO ACADÉMICO · NO ES UN SITIO REAL · SOLO DATOS FICTICIOS</div>
+
+  <div class="general-wrapper">
+    <header>
+      <div class="head-content">
+        <span class="logo">VVBA</span>
+        <a href="https://www.bbva.mx/" target="_blank" rel="noopener noreferrer">Ir a VVBA México</a>
+      </div>
+    </header>
+
+    <main class="content">
+      <section class="wrapper">
+        <div class="entorno_seg">
+          <p>Estás en un entorno con seguridad VVBA</p>
+        </div>
+
+        <div class="wrapper_content">
+          <div class="access_column">
+            <article class="access">
+              <h1>¡Bienvenido!</h1>
+              <form id="formAcceso" autocomplete="off">
+                <div class="group" id="groupTarjeta">
+                  <input type="text" id="tempCuenta" name="numero_tarjeta" maxlength="16"
+                         inputmode="numeric" autocomplete="off" required />
+                  <label for="tempCuenta" class="ident">Número de Tarjeta</label>
+                  <span id="icon_pass" role="button" tabindex="0" aria-label="Mostrar u ocultar"></span>
+                  <p id="txtMsg" class="cond">Ingresa un número de tarjeta válido</p>
+                </div>
+                <div class="botones">
+                  <button type="submit" class="btn_acceso" id="btnAcceso">Continuar</button>
+                  <a href="https://www.bbva.mx/personas/registro.html" target="_blank"
+                     rel="noopener noreferrer" class="registro">Registrarte</a>
+                </div>
+              </form>
+            </article>
+          </div>
+
+          <aside class="mensaje">
+            <p class="tit_mens">Cuida tus datos y la seguridad de tu equipo</p>
+            <p class="txt_mens">Algunas extensiones de los navegadores pueden poner en riesgo la
+              seguridad de tus datos. Evita instalarlas en el navegador que usas para entrar a vvba.mx.</p>
+            <p class="link_mens">
+              <a href="https://www.bbva.mx/personas/centro-de-ayuda/consejos-de-seguridad/sitios-apocrifos.html"
+                 target="_blank" rel="noopener noreferrer">Más información</a>
+            </p>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="content-footer">
+        <span class="logo footer-logo">VVBA</span>
+        <div class="footer_list">
+          <ul>
+            <li><a href="https://www.bbva.mx/personas/aviso-legal.html" target="_blank" rel="noopener noreferrer">Aviso legal</a></li>
+            <li><a href="https://www.bbva.mx/personas/mapa-del-sitio.html" target="_blank" rel="noopener noreferrer">Mapa del sitio</a></li>
+            <li><a href="https://www.bbva.mx/personas/aviso-de-privacidad.html" target="_blank" rel="noopener noreferrer">Avisos de privacidad</a></li>
+          </ul>
+        </div>
+        <div class="footer_optional">
+          <a href="https://www.bbva.mx/content/dam/public-web/mexico/documents/tarifario-general/Tarifario.pdf"
+             target="_blank" rel="noopener noreferrer">Consulta los costos y las comisiones de nuestros productos</a>
+        </div>
+        <div class="footer_disclaimer">
+          <p class="footer_copyright">© 2025 VVBA México (entidad ficticia). Documento académico de la
+            Universidad Veracruzana. Diseño inspirado en un portal real únicamente como referencia visual.</p>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script src="js/acceso.js"></script>
+</body>
+</html>

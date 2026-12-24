@@ -1,0 +1,18 @@
+# === Dependencias ===
+node_modules/
+
+# === Entorno y secretos (NO subir al repositorio) ===
+.env
+*.env
+!.env.example
+
+# === Logs y cache ===
+*.log
+__pycache__/
+*.pyc
+
+# === Archivos de sistema / editores ===
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

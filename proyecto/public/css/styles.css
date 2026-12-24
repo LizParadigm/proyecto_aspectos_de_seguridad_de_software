@@ -1,0 +1,196 @@
+/* ===========================================================
+   VVBA - Estilos replicados del portal original (styles_novo.css)
+   como referencia visual. Banco FICTICIO, uso educativo en
+   laboratorio aislado. Única diferencia de marca: VVBA.
+   =========================================================== */
+
+* { box-sizing: border-box; }
+body, h1 { margin: 0; }
+
+body {
+  background: #f7f8f8;
+  color: #121212;
+  font-family: "Benton Sans BBVA", Arial, Helvetica, sans-serif;
+}
+
+/* Banner de laboratorio (no existe en el original; marca que es una prueba) */
+.lab-banner {
+  background: #b00020; color: #fff; text-align: center;
+  font-size: 12px; font-weight: 600; letter-spacing: .3px; padding: 6px 10px;
+}
+
+.logo {
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: 800; font-size: 26px; letter-spacing: .5px; color: #001392;
+}
+
+.general-wrapper {
+  display: flex; flex-direction: column; min-height: 100vh; margin: 0 16px;
+}
+
+.content-footer, .head-content, .wrapper {
+  max-width: 1224px; margin: 0 auto;
+}
+
+/* ---------------- Header ---------------- */
+header {
+  width: 100%; border-radius: 16px; margin: 24px 0;
+  position: sticky; top: 0; height: 64px; background: #fff; z-index: 3;
+  box-shadow: 0 4px 4px 0 rgba(18,18,18,.04), 0 1px 3px 0 rgba(39,41,45,.02);
+}
+.head-content {
+  height: 100%; display: flex; align-items: center; justify-content: space-between;
+  padding: 0 20px;
+}
+.head-content a {
+  text-decoration: none; color: #001392; font-weight: 500; font-size: 15.01px;
+  line-height: 24px; text-align: right; padding-right: 28px;
+  background-repeat: no-repeat; background-size: contain; background-position: right center;
+  background-image: url("data:image/svg+xml;utf8,<svg width='24' height='24' viewBox='0 0 24 24' fill='none' xmlns='http://www.w3.org/2000/svg'><path fill-rule='evenodd' clip-rule='evenodd' d='M21.0082 2C21.556 2 22 2.45531 22 2.9918V21.0082C22 21.556 21.5447 22 21.0082 22H2.9918C2.44405 22 2 21.5447 2 21.0082V2.9918C2 2.44405 2.45531 2 2.9918 2H21.0082ZM17.4545 6.54545H9.27273V8.36364H14.2364L6.52655 16.1818H9.09782L15.6364 9.75955V14.7273H17.4545V6.54545Z' fill='%23001392'/></svg>");
+}
+.head-content a:hover { color: #070e46; }
+
+/* ---------------- Contenido ---------------- */
+.content { flex-grow: 1; }
+.wrapper { display: block; height: 100%; }
+
+.entorno_seg {
+  margin-left: 20px; background-repeat: no-repeat; background-position: left center;
+  background-origin: content-box; background-clip: border-box;
+  background-image: url("data:image/svg+xml;utf8,<svg width='12' height='16' viewBox='0 0 12 16' fill='none' xmlns='http://www.w3.org/2000/svg'><path fill-rule='evenodd' clip-rule='evenodd' d='M10.2778 6.77762V4.9389C10.2778 2.57849 8.36256 0.666504 6 0.666504C3.64227 0.666504 1.72222 2.57928 1.72222 4.9389V6.77762H1.10708C0.771944 6.77762 0.5 7.0531 0.5 7.39288V14.7178C0.5 15.0582 0.771822 15.3332 1.10708 15.3332H10.8929C11.2281 15.3332 11.5 15.0577 11.5 14.7178V7.39288C11.5 7.05261 11.2282 6.77762 10.8929 6.77762H10.2778ZM9.05556 6.77762V4.93823C9.05556 3.25963 7.68752 1.88873 6 1.88873C4.3159 1.88873 2.94444 3.25401 2.94444 4.93823V6.77762H9.05556Z' fill='%23121212'/></svg>");
+}
+.entorno_seg p {
+  font-weight: 350; font-size: 12px; line-height: 16px; color: #070e48; margin: 0 20px;
+}
+
+.wrapper_content {
+  display: flex; justify-content: space-between; align-items: flex-start;
+  margin-top: 20px; gap: 25px;
+}
+.access_column { width: 808px; max-width: 100%; display: flex; flex-direction: column; }
+
+/* Aviso lateral "Cuida tus datos" (como en el original) */
+.mensaje {
+  width: 392px; min-height: 208px; border-radius: 16px; background-color: #fff5e5;
+  padding: 24px 24px 24px 48px; background-repeat: no-repeat; background-position: 24px 37px;
+  background-image: url("data:image/svg+xml;utf8,<svg width='20' height='20' viewBox='0 0 20 20' fill='none' xmlns='http://www.w3.org/2000/svg'><path d='M9.10039 14.7999C9.10039 14.3029 9.50339 13.8999 10.0004 13.8999C10.4974 13.8999 10.9004 14.3029 10.9004 14.7999C10.9004 15.2969 10.4974 15.6999 10.0004 15.6999C9.50339 15.6999 9.10039 15.2969 9.10039 14.7999ZM19.6004 9.9999C19.6004 4.7069 15.2934 0.399902 10.0004 0.399902C4.70739 0.399902 0.400391 4.7069 0.400391 9.9999C0.400391 15.2929 4.70739 19.5999 10.0004 19.5999C15.2934 19.5999 19.6004 15.2929 19.6004 9.9999ZM18.0004 9.9999C18.0004 14.4109 14.4114 17.9999 10.0004 17.9999C5.58939 17.9999 2.00039 14.4109 2.00039 9.9999C2.00039 5.5889 5.58939 1.9999 10.0004 1.9999C14.4114 1.9999 18.0004 5.5889 18.0004 9.9999ZM10.8004 4.3999H9.20039V12.2999H10.8004V4.3999Z' fill='%23B98409'/></svg>");
+}
+.tit_mens { margin: 0 0 8px; font-size: 15.01px; color: #121212; font-weight: 700;
+  font-family: "Benton Sans BBVA-Med", Arial, Helvetica, sans-serif; }
+.txt_mens { margin: 0 0 12px; font-size: 15.01px; color: #121212; line-height: 1.5; }
+.link_mens { margin: 0; }
+.link_mens a { color: #001392; text-decoration: none;
+  font-family: "Benton Sans BBVA-Med", Arial, Helvetica, sans-serif; font-weight: 600; }
+.link_mens a:hover { color: #121212; }
+
+.access {
+  width: 808px; max-width: 100%; min-height: 264px; background: #fff;
+  border-radius: 16px; padding: 8px 24px;
+}
+
+h1 {
+  font-family: Georgia, "Times New Roman", serif; font-weight: 700;
+  font-size: 36px; color: #070e46;
+}
+
+.group {
+  position: relative; margin-top: 16px; margin-bottom: 20px;
+  width: 392px; max-width: calc(100% - 3rem);
+}
+.group input {
+  font-family: "Benton Sans BBVA", Arial, Helvetica, sans-serif; font-size: 16px;
+  padding: 1.25rem .25rem .25rem 1rem; display: block; background: #f4f4f4;
+  color: #070e46; width: 100%; height: 56px; border-radius: 8px;
+  border: 1px solid #ededed; outline: none; letter-spacing: 1px;
+}
+.group input:focus { border: 2px solid #070e46; }
+
+label {
+  position: absolute; transition: .2s; color: #666; font-size: 16px; left: 16px; top: 19px;
+}
+.group input:focus ~ label,
+.group.filled label { top: 10px; font-size: 12px; color: #666; }
+
+#icon_pass {
+  position: absolute; width: 16px; height: 16px; top: 50%; right: .5rem;
+  transform: translateY(-50%); padding: 12px; cursor: pointer; user-select: none;
+  background-color: transparent; background-repeat: no-repeat; background-position: center;
+  background-image: url("data:image/svg+xml;utf8,<svg width='24' height='24' viewBox='0 0 24 24' fill='none' xmlns='http://www.w3.org/2000/svg'><path fill-rule='evenodd' clip-rule='evenodd' d='M12 3.75C20.25 3.75 23 12 23 12L22.8657 12.3545C22.2266 13.9336 19.2188 20.25 12 20.25C3.75 20.25 1 12 1 12L1.07478 11.7961C1.56396 10.5256 4.52344 3.75 12 3.75ZM12 6.5C8.96244 6.5 6.5 8.96239 6.5 12C6.5 15.0375 8.96244 17.5 12 17.5C15.0376 17.5 17.5 15.0375 17.5 12C17.5 8.96239 15.0376 6.5 12 6.5ZM12.0092 8.33359L12 12.0003L14.5713 9.38682C15.2473 10.052 15.6667 10.9768 15.6667 12C15.6667 14.025 14.025 15.6667 12 15.6667C9.97497 15.6667 8.33333 14.025 8.33333 12C8.33333 10.0403 9.87076 8.43964 11.8136 8.33865L12.0092 8.33359Z' fill='%23001391'/></svg>");
+}
+
+p.cond {
+  display: none; color: #c30a0a; font-size: 14px; background-repeat: no-repeat;
+  background-position: left center; padding-left: 25px; margin: 8px 0 16px 16px;
+  background-image: url("data:image/svg+xml;utf8,<svg width='14' height='12' viewBox='0 0 14 12' fill='none' xmlns='http://www.w3.org/2000/svg'><path d='M6.99999 9.91202C7.33136 9.91202 7.59999 9.64339 7.59999 9.31202C7.59999 8.98065 7.33136 8.71202 6.99999 8.71202C6.66862 8.71202 6.39999 8.98065 6.39999 9.31202C6.39999 9.64339 6.66862 9.91202 6.99999 9.91202Z' fill='%23C30A0A'/><path d='M7.53332 4.51202H6.46666V7.71202H7.53332V4.51202Z' fill='%23C30A0A'/><path d='M12.426 11.9787H1.57399C1.29132 11.9787 1.03599 11.8347 0.889325 11.5927C0.743325 11.3514 0.733991 11.0574 0.865325 10.8074L6.29132 0.448686C6.42999 0.184019 6.70132 0.0200195 6.99999 0.0200195C7.29866 0.0200195 7.56999 0.184019 7.70866 0.448686L13.1347 10.8074C13.266 11.0574 13.2567 11.3514 13.1107 11.5927C12.9647 11.834 12.7087 11.9787 12.426 11.9787ZM2.01466 10.912H11.9853L6.99999 1.39469L2.01466 10.912Z' fill='%23C30A0A'/></svg>");
+}
+p.cond.show { display: block; }
+
+.botones { display: flex; align-items: center; gap: 28px; margin-top: 4px; }
+.btn_acceso {
+  min-width: 128px; border: none; border-radius: 8px; padding: 16px 32px;
+  background: #001392; font-size: 15px; color: #fff; cursor: pointer;
+  font-family: "Benton Sans BBVA-Med", Arial, Helvetica, sans-serif; font-weight: 600;
+}
+.btn_acceso:hover { background: #00107a; }
+.registro {
+  text-decoration: none; color: #001392; font-weight: 600; font-size: 15px;
+  font-family: "Benton Sans BBVA-Med", Arial, Helvetica, sans-serif;
+}
+
+/* ---------------- Footer ---------------- */
+footer {
+  width: 100%; border-radius: 16px; margin: 24px 0;
+  height: 352px; background: #001391;
+}
+.content-footer { display: flex; flex-direction: column; padding: 48px 20px; }
+.footer-logo { color: #fff; }
+.footer_list { display: flex; width: 100%; margin-top: 80px; }
+.footer_list ul { padding: 0; margin: 0; }
+.footer_list ul li { display: inline-block; margin-right: 20px; }
+.content-footer a {
+  font-family: "Benton Sans BBVA", Arial, Helvetica, sans-serif; font-weight: 500;
+  font-size: 15.01px; line-height: 24px; color: #85c8ff; text-decoration: none;
+}
+.content-footer a:hover { color: #fff; }
+.footer_optional { margin-top: 12px; }
+.footer_disclaimer { margin-top: 40px; }
+.footer_copyright {
+  font-family: "Benton Sans BBVA", Arial, Helvetica, sans-serif;
+  font-weight: 350; font-size: 15.01px; line-height: 24px; color: #fff; margin: 0;
+}
+
+@media (max-width: 730px) {
+  .access_column, .access, .mensaje { width: 100%; }
+  .access { height: auto; }
+  .wrapper_content { flex-direction: column; }
+  .group { width: 100%; min-width: 100%; }
+  .btn_acceso { width: 100%; }
+  h1 { font-size: 28px; }
+  footer { height: auto; }
+  .content-footer { text-align: center; }
+  .footer_list, .footer_list ul li { display: block; }
+}
+
+/* ---------------- Pantalla 2: Contraseña ---------------- */
+body.screen2 { background: #fff; }
+.pass-main { max-width: 470px; margin: 70px auto; padding: 0 20px; }
+.pass-title {
+  text-align: center; font-family: Georgia, "Times New Roman", serif;
+  font-weight: 400; font-size: 40px; color: #111; margin: 0 0 44px;
+}
+.pass-field { background: #f3f3f3; border-bottom: 1px solid #6f6f6f; padding: 10px 14px 8px; margin-bottom: 30px; }
+.pass-field label { position: static; display: block; color: #6b6b6b; font-size: 12px; margin-bottom: 6px; transition: none; }
+.masked-value { font-size: 16px; letter-spacing: 1px; color: #2a2a2a; min-height: 20px; }
+.pass-field input { width: 100%; border: none; outline: none; font-size: 16px; letter-spacing: 3px; background: transparent; color: #2a2a2a; height: auto; }
+
+.pass-actions { display: flex; align-items: center; justify-content: space-between; margin-top: 36px; }
+.olvidaste { color: #1973b8; font-weight: 700; text-decoration: none; font-size: 15px; }
+.btn_continuar {
+  background: #1973b8; color: #fff; border: none; border-radius: 4px;
+  padding: 14px 34px; font-size: 15px; font-weight: 700; cursor: pointer;
+}
+.btn_continuar:hover { background: #155e96; }
+.error-servidor {
+  margin-top: 28px; color: #b00020; background: #fdecec; border: 1px solid #f3c2c2;
+  border-radius: 4px; padding: 12px 14px; font-size: 14px; text-align: center;
+}

@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Infografía — No muerdas el anzuelo (VVBA, material académico)</title>
+<style>
+  :root{
+    --azul:#072146;        /* azul corporativo oscuro */
+    --azul2:#1464a5;       /* azul medio */
+    --acento:#f8cd51;      /* amarillo acento */
+    --rojo:#c0392b;
+    --verde:#1e7a46;
+    --tinta:#12243b;
+    --gris:#5a6b7b;
+    --fondo:#eef2f6;
+    --tarjeta:#ffffff;
+    --borde:#d8e0e8;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0; background:var(--fondo);
+    font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    color:var(--tinta); line-height:1.45;
+  }
+  .hoja{
+    max-width:900px; margin:24px auto; background:var(--tarjeta);
+    border:1px solid var(--borde); border-radius:14px; overflow:hidden;
+    box-shadow:0 10px 30px rgba(7,33,70,.10);
+  }
+  .lab{
+    background:var(--acento); color:#3a2e00; text-align:center;
+    font-weight:700; font-size:12px; letter-spacing:.04em; padding:7px 10px;
+  }
+  header.hero{
+    background:linear-gradient(135deg,var(--azul),var(--azul2));
+    color:#fff; padding:28px 32px 26px;
+  }
+  .marca{font-weight:800; letter-spacing:.14em; font-size:14px; opacity:.9;}
+  header.hero h1{margin:6px 0 4px; font-size:30px; line-height:1.1;}
+  header.hero p.sub{margin:0; font-size:15px; opacity:.92;}
+  .lema{
+    margin-top:16px; display:inline-block; background:var(--acento);
+    color:#3a2e00; font-weight:800; padding:8px 14px; border-radius:999px; font-size:15px;
+  }
+  .cuerpo{padding:26px 32px 10px;}
+  h2.titsec{
+    font-size:13px; letter-spacing:.08em; text-transform:uppercase;
+    color:var(--azul2); margin:26px 0 12px; border-left:4px solid var(--acento);
+    padding-left:10px;
+  }
+  /* paso a paso del ataque */
+  .flujo{display:flex; flex-wrap:wrap; gap:10px;}
+  .flujo .paso{
+    flex:1 1 150px; background:#f4f7fa; border:1px solid var(--borde);
+    border-radius:10px; padding:12px; position:relative;
+  }
+  .flujo .paso b{display:block; color:var(--azul); font-size:14px; margin-bottom:4px;}
+  .flujo .paso span{font-size:13px; color:var(--gris);}
+  .flujo .n{
+    position:absolute; top:-10px; left:-10px; width:26px; height:26px; border-radius:50%;
+    background:var(--azul2); color:#fff; font-weight:700; font-size:13px;
+    display:flex; align-items:center; justify-content:center;
+  }
+  /* señales */
+  .senales{display:grid; grid-template-columns:1fr 1fr; gap:14px;}
+  .senal{
+    border:1px solid var(--borde); border-radius:10px; padding:14px 16px; background:#fff;
+  }
+  .senal .ico{font-size:22px;}
+  .senal h3{margin:6px 0 6px; font-size:16px; color:var(--azul);}
+  .senal p{margin:0; font-size:13.5px; color:var(--tinta);}
+  .url{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; font-size:12.5px;}
+  .ok{color:var(--verde); font-weight:700;}
+  .mal{color:var(--rojo); font-weight:700;}
+  /* escudo / defensas */
+  .defensas{display:grid; grid-template-columns:1fr 1fr; gap:12px;}
+  .def{display:flex; gap:10px; align-items:flex-start; background:#f4f7fa;
+    border:1px solid var(--borde); border-radius:10px; padding:12px 14px;}
+  .def .ico{font-size:20px; line-height:1;}
+  .def b{color:var(--azul); font-size:14.5px;}
+  .def span{display:block; font-size:13px; color:var(--gris); margin-top:2px;}
+  /* checklist */
+  .check{background:var(--azul); color:#fff; border-radius:12px; padding:18px 22px; margin-top:8px;}
+  .check h2{margin:0 0 10px; font-size:17px; color:var(--acento);}
+  .check ul{margin:0; padding:0; list-style:none;}
+  .check li{padding:6px 0 6px 30px; position:relative; font-size:14px; border-bottom:1px solid rgba(255,255,255,.12);}
+  .check li:last-child{border-bottom:none;}
+  .check li::before{content:"✓"; position:absolute; left:4px; top:6px; color:var(--acento); font-weight:800;}
+  .reglaoro{
+    margin-top:14px; text-align:center; font-size:19px; font-weight:800; color:var(--azul);
+    background:var(--acento); border-radius:10px; padding:14px;
+  }
+  footer{padding:16px 32px 26px; font-size:11.5px; color:var(--gris);}
+  footer .marcaf{font-weight:700; color:var(--azul);}
+  @media (max-width:640px){
+    .senales,.defensas{grid-template-columns:1fr;}
+    header.hero h1{font-size:24px;}
+  }
+  @media print{
+    body{background:#fff;}
+    .hoja{box-shadow:none; border:none; margin:0; max-width:100%;}
+    .check{-webkit-print-color-adjust:exact; print-color-adjust:exact;}
+    header.hero,.lab,.reglaoro,.check li::before{-webkit-print-color-adjust:exact; print-color-adjust:exact;}
+  }
+</style>
+</head>
+<body>
+  <div class="hoja">
+    <div class="lab">⚠️ MATERIAL ACADÉMICO · SIMULACIÓN EDUCATIVA · BANCO FICTICIO "VVBA" · NO ES UN SITIO REAL</div>
+
+    <header class="hero">
+      <div class="marca">VVBA · CONCIENCIACIÓN EN SEGURIDAD</div>
+      <h1>No muerdas el anzuelo</h1>
+      <p class="sub">Cómo reconocer un banco falso antes de escribir tu tarjeta o tu contraseña.</p>
+      <div class="lema">Mira la dirección, no el diseño</div>
+    </header>
+
+    <div class="cuerpo">
+
+      <h2 class="titsec">¿Qué es el phishing?</h2>
+      <p style="margin-top:0; font-size:14px;">Un sitio que <strong>imita</strong> al de tu banco para que entregues tus datos. El diseño puede ser idéntico; el engaño está en los detalles. Así actúa:</p>
+      <div class="flujo">
+        <div class="paso"><span class="n">1</span><b>El cebo</b><span>Llega un mensaje o correo con un enlace "urgente".</span></div>
+        <div class="paso"><span class="n">2</span><b>La copia</b><span>Abre una página que se ve igual que tu banco.</span></div>
+        <div class="paso"><span class="n">3</span><b>El robo</b><span>Escribes tarjeta y contraseña… y ya las capturó.</span></div>
+        <div class="paso"><span class="n">4</span><b>La tapadera</b><span>"Error, intenta de nuevo" y te manda al sitio real.</span></div>
+      </div>
+
+      <h2 class="titsec">4 señales para descubrirlo</h2>
+      <div class="senales">
+        <div class="senal">
+          <div class="ico">🔗</div>
+          <h3>1. La dirección (lo más importante)</h3>
+          <p>El nombre del banco debe ir <strong>justo antes de la primera barra</strong>.<br>
+          <span class="url ok">bbva.mx</span>/acceso &nbsp;✔<br>
+          <span class="url mal">bbva.mx.seguro-login.com</span> &nbsp;✘</p>
+        </div>
+        <div class="senal">
+          <div class="ico">🔒</div>
+          <h3>2. El candado NO basta</h3>
+          <p>El candadito solo dice que la conexión va cifrada, <strong>no</strong> que sea tu banco. Los sitios falsos también lo tienen.</p>
+        </div>
+        <div class="senal">
+          <div class="ico">✍️</div>
+          <h3>3. Errores y prisas</h3>
+          <p>Faltas de ortografía, saludos genéricos y mensajes de <strong>urgencia</strong> ("tu cuenta se bloquea en 24h") son señales de alarma.</p>
+        </div>
+        <div class="senal">
+          <div class="ico">✉️</div>
+          <h3>4. ¿Cómo llegaste?</h3>
+          <p>Tu banco <strong>no</strong> te pide iniciar sesión desde un enlace de correo, SMS o QR. Entra tú por la app o escribiendo la dirección.</p>
+        </div>
+      </div>
+
+      <h2 class="titsec">Tu escudo: aunque falles, te protege</h2>
+      <div class="defensas">
+        <div class="def"><div class="ico">📱</div><div><b>Verificación en dos pasos (MFA)</b><span>Aunque roben tu contraseña, no entran sin el código de tu teléfono.</span></div></div>
+        <div class="def"><div class="ico">🏦</div><div><b>Entra por la app oficial</b><span>O escribe tú la dirección. Nunca desde un enlace que te mandaron.</span></div></div>
+        <div class="def"><div class="ico">🔑</div><div><b>Gestor de contraseñas</b><span>Si no te autollena, es que <strong>no</strong> es la página real.</span></div></div>
+        <div class="def"><div class="ico">🛡️</div><div><b>Filtro de sitios peligrosos</b><span>Un buen filtro bloquea muchos sitios falsos antes de que los abras.</span></div></div>
+      </div>
+
+      <h2 class="titsec">Antes de teclear, confirma</h2>
+      <div class="check">
+        <h2>Lista rápida</h2>
+        <ul>
+          <li>La dirección muestra el nombre <strong>exacto</strong> de mi banco.</li>
+          <li>No llegué por un enlace de correo, SMS, WhatsApp o QR.</li>
+          <li>No hay faltas de ortografía ni mensajes de urgencia.</li>
+          <li>No me piden de golpe contraseña + NIP + CVV + token.</li>
+          <li>Tengo activada la verificación en dos pasos (MFA).</li>
+        </ul>
+      </div>
+      <div class="reglaoro">Si algo no cuadra: cierra, no escribas nada y entra por tu cuenta.</div>
+    </div>
+
+    <footer>
+      <span class="marcaf">VVBA — Material educativo de concienciación.</span>
+      Universidad Veracruzana · Facultad de Negocios y Tecnologías · Experiencia educativa "Aspectos de seguridad para el desarrollo de software" · Docente: Oscar Pulido Prieto · Estudiante: Elias Jesus Rendon Calvario (zs25023633).
+      VVBA es una entidad <strong>ficticia</strong>; el diseño se inspira en un portal real únicamente como referencia visual. Material defensivo y académico, sin datos reales.
+    </footer>
+  </div>
+</body>
+</html>
