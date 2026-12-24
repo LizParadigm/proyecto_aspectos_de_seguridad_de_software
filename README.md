@@ -27,8 +27,10 @@ El sitio reproduce un flujo de **dos pantallas** (número de tarjeta → contras
 │   ├── documento-de-diseno.md
 │   ├── manual-de-deteccion.md
 │   ├── propuesta-de-defensa.md
+│   ├── reporte-de-analisis-de-riesgos.md
 │   ├── guion-de-video.md
 │   ├── infografia-concienciacion.html
+│   ├── guia-de-demostracion.md
 │   └── carta compromiso - entregable.docx
 └── proyecto/              ← código de la simulación (lo ejecutable)
     ├── server.js, db.js, package.json, schema.sql
@@ -48,8 +50,10 @@ El sitio reproduce un flujo de **dos pantallas** (número de tarjeta → contras
 | [Documento de diseño](documentacion/documento-de-diseno.md) | Ingeniería social, flujo de datos, arquitectura y esquema de BD. |
 | [Manual de detección](documentacion/manual-de-deteccion.md) | Cómo reconocer el sitio falso: URL, HTTPS/certificados, redacción, dominios apócrifos. |
 | [Propuesta de defensa](documentacion/propuesta-de-defensa.md) | Defensa en profundidad: MFA/2FA, DNS filtering, gestor de contraseñas, verificación de dominio. |
+| [Reporte de análisis de riesgos](documentacion/reporte-de-analisis-de-riesgos.md) | Impacto del ataque en una organización, vulnerabilidad del usuario, matriz de riesgos y riesgo residual. |
 | [Guion de video](documentacion/guion-de-video.md) | Guion de concienciación (~2 min) para público no técnico. |
 | [Infografía](documentacion/infografia-concienciacion.html) | Infografía imprimible de concienciación (abrir en el navegador). |
+| [Guía de demostración](documentacion/guia-de-demostracion.md) | Guion de apoyo para la demostración en vivo del laboratorio. |
 | Carta compromiso | `documentacion/carta compromiso - entregable.docx` — versión entregable (pendiente de fecha y firma). |
 
 ---
